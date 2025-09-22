@@ -1,0 +1,12 @@
+langchain>=0.2.10
+langchain-community>=0.2.10
+langchain-huggingface>=0.0.3
+huggingface_hub>=0.23.0
+sentence-transformers>=2.7.0
+transformers>=4.43.0
+torch>=2.2.0; platform_system != 'Windows' or platform_machine != 'x86'
+faiss-cpu
+streamlit
+python-dotenv
+PyPDF2
+pydantic
